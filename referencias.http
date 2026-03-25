@@ -1,0 +1,55 @@
+###
+
+GET http://localhost:3000/usuarios
+
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+ "nome": "Vinicius",
+ "senha": "12345"
+}
+###
+PUT http://localhost:3000/usuarios/4
+Content-Type: application/json
+
+{
+ "nome": "Marcos",
+ "senha": "leaf green"
+}
+
+###
+
+DELETE http://localhost:3000/usuarios/3
+
+###
+
+GET http://localhost:3000/filmes
+
+###
+
+POST http://localhost:3000/filmes
+Content-Type: application/json
+
+{
+ "titulo": "Os Croods",
+ "diretor": "Helena Bequi"
+}
+
+###
+
+PUT http://localhost:3000/filmes/1
+Content-Type: application/json
+
+{
+ "titulo": "Os Incriveis",
+ "diretor": "Raul de Souza"
+}
+
+###
+
+DELETE http://localhost:3000/filmes/1
+
+###
